@@ -1,0 +1,17 @@
+Local network credentials
+firmware/secrets.h
+Python
+pycache/
+*.py[cod]
+.venv/
+venv/
+Arduino build output
+build/
+*.elf
+*.bin
+*.hex
+Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*~
