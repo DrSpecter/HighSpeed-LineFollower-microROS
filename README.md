@@ -180,3 +180,7 @@ the appropriate rights to distribute the code.
 [Watch / download the physical robot demonstration](https://github.com/DrSpecter/HighSpeed-LineFollower-microROS/releases/download/demo-2026-11-25/ClimbX-Demo-1080p60.mp4)
 
 Full-resolution recording: 1920x1080, 60 fps.
+
+## Physical Demonstration
+
+[Watch the ClimbX physical robot demonstration](https://github.com/DrSpecter/HighSpeed-LineFollower-microROS/releases/download/demo-2026-11-25/Climbx.Video.mp4)
